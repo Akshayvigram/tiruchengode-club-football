@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book A Training Session | Tiruchengode Club Football (TCF)</title>
+<meta name="description" content="Register for a TCF training session or trial. Fill the form and we'll confirm your slot over WhatsApp or email.">
+<link rel="icon" href="logo.jpeg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="preloader"><div class="loader-ball"></div></div>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-links">
+      <span><i class="fa-solid fa-location-dot"></i>Pattaraimedu, Tiruchengode, Tamil Nadu 637209</span>
+      <span><i class="fa-solid fa-phone"></i><a href="tel:+910000000000">+91 00000 00000</a></span>
+    </div>
+    <div class="topbar-social">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="https://wa.me/910000000000" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <nav class="navbar container">
+    <a href="index.html" class="brand">
+      <img src="logo.jpeg" alt="TCF Crest">
+      <div class="brand-text">
+        <strong>Tiruchengode Club Football</strong>
+        <span>Play &middot; Grow &middot; Achieve</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="opportunities.html">Opportunities</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="training.html">Training</a>
+      <a href="contact.html">Contact</a>
+      <a href="register.html" class="btn btn-gold nav-cta">Book Training</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="hero hero-sm page-hero">
+  <div class="hero-slideshow">
+    <div class="hero-slide active" style="background-image:url('pictures/WhatsApp%20Image%202026-12-28%20at%207.46.28%20PM%20(1).jpeg')"></div>
+    <div class="hero-slide" style="background-image:url('pictures/WhatsApp%20Image%202026-12-28%20at%207.46.24%20PM.jpeg')"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="eyebrow">BOOK A SESSION</div>
+    <h1 data-reveal>Register For <span class="line2" style="display:inline">Training</span></h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>Register</span></div>
+  </div>
+</section>
+
+<!-- ================= REGISTER FORM ================= -->
+<section class="section-pad">
+  <div class="container">
+    <div class="split" style="align-items:flex-start;">
+
+      <div data-reveal="left" style="order:2;">
+        <div class="form-wrap">
+          <div class="eyebrow">TRAINING REGISTRATION</div>
+          <h2 class="section-title" style="font-size:30px;">Book Your <span>Trial Session</span></h2>
+          <p class="section-sub" style="margin-bottom:30px;">Fill in the details below. On submit, we'll open WhatsApp with your details pre-filled so our coaching team can confirm your slot.</p>
+
+          <form id="registerForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Player Name <span class="req">*</span></label>
+                <input type="text" name="playerName" placeholder="Full name of the player" required>
+              </div>
+              <div class="form-group">
+                <label>Age <span class="req">*</span></label>
+                <input type="number" name="age" min="4" max="60" placeholder="Age in years" required>
+              </div>
+              <div class="form-group">
+                <label>Category <span class="req">*</span></label>
+                <select name="category" required>
+                  <option value="" disabled selected>Select a category</option>
+                  <option>Mini Strikers (U6–U8)</option>
+                  <option>Grassroots Development (U9–U12)</option>
+                  <option>Junior Development (U13–U15)</option>
+                  <option>Youth Elite (U16–U18)</option>
+                  <option>Girls Football (All Ages)</option>
+                  <option>Senior / Open Category</option>
+                  <option>Not sure — please advise</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Gender <span class="req">*</span></label>
+                <div class="radio-row" style="padding-top:8px;">
+                  <label class="radio-pill"><input type="radio" name="gender" value="Male" required> Male</label>
+                  <label class="radio-pill"><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Parent / Guardian Name</label>
+                <input type="text" name="guardianName" placeholder="Required for players under 18">
+              </div>
+              <div class="form-group">
+                <label>Phone Number <span class="req">*</span></label>
+                <input type="tel" name="phone" placeholder="10-digit mobile number" required>
+              </div>
+              <div class="form-group full">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="you@example.com">
+              </div>
+              <div class="form-group full">
+                <label>Preferred Training Days</label>
+                <input type="text" name="days" placeholder="e.g. Weekday evenings, Weekends">
+              </div>
+              <div class="form-group full">
+                <label>Message</label>
+                <textarea name="message" placeholder="Anything you'd like us to know — prior experience, position played, etc."></textarea>
+              </div>
+            </div>
+
+            <div class="form-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>On submit, this form opens a pre-filled WhatsApp message to the TCF team so we can confirm your trial slot quickly. Prefer email? Use the <a href="contact.html" style="color:var(--gold)">Contact page</a> instead.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" style="margin-top:28px;">
+              <i class="fa-brands fa-whatsapp"></i> Submit &amp; Confirm On WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div data-reveal="right" style="order:1; position:sticky; top:110px;">
+        <div class="eyebrow">HOW IT WORKS</div>
+        <h2 class="section-title" style="font-size:30px;">Three Steps To <span>Join TCF</span></h2>
+        <div class="timeline" style="margin:0;">
+          <div class="timeline-item">
+            <h4>1. Fill The Form</h4>
+            <p>Tell us a bit about the player — age, category and preferred days.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>2. Confirm On WhatsApp</h4>
+            <p>We'll message you back to confirm the trial date, time and ground.</p>
+          </div>
+          <div class="timeline-item">
+            <h4>3. Attend Your First Session</h4>
+            <p>Come down to the Government Boys School Cricket Ground and get started.</p>
+          </div>
+        </div>
+        <div class="contact-chip" style="margin-top:20px;">
+          <div class="cicon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h4>Prefer to call?</h4>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="TCF Crest">
+          <div>
+            <strong>Tiruchengode Club Football</strong>
+            <span>PLAY &middot; GROW &middot; ACHIEVE</span>
+          </div>
+        </div>
+        <p>A football academy in Tiruchengode nurturing boys &amp; girls of every age group through structured training, leagues and tournaments.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://wa.me/910000000000" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <ul>
+          <li><a href="training.html">Training</a></li>
+          <li><a href="register.html">Book a Session</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> Government Boys School Cricket Ground, Sankari Road, SH 86, Pattaraimedu, Tiruchengode, Tamil Nadu 637209</li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@tcffootball.com">info@tcffootball.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> Tiruchengode Club Football (TCF). All rights reserved.</span>
+      <span>Designed with <i class="fa-solid fa-heart" style="color:var(--red)"></i> for Tiruchengode football.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <a class="fab whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button class="fab totop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
